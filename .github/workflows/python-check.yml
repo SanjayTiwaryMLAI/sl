@@ -21,4 +21,4 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Compile source
-        run: python -m py_compile src/train_model.py
+        run: python -m py_compile src/train_model.py src/cluster_model.py src/model_comparison.py
